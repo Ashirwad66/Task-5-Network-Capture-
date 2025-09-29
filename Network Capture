@@ -1,0 +1,38 @@
+# Task 5: Capture and Analyze Network Traffic Using Wireshark
+
+## 🎯 Objective
+Capture live network packets using Wireshark and identify basic protocols and traffic types.
+
+## 🛠️ Tools Used
+- **Wireshark** (Free)
+- Operating System: [Your OS here – Windows/Linux]
+
+## 📌 Steps Performed
+1. Installed Wireshark on the system.
+2. Selected the active network interface for capturing packets.
+3. Started packet capture and generated network traffic by:
+   - Browsing websites
+   - Pinging a server
+4. Stopped capture after approximately 1 minute.
+5. Filtered captured packets by protocol (HTTP, DNS, TCP, etc.).
+6. Identified at least 3 different protocols in the capture.
+7. Exported the capture as a `.pcap` file.
+8. Documented findings and packet details.
+
+## 📊 Example Findings
+- **HTTP**: Detected browsing traffic to websites.
+- **DNS**: Domain name resolution queries for accessed sites.
+- **TCP**: Handshake and session packets for active connections.
+
+## 📂 Repository Contents
+- `capture/` → Exported `.pcap` file of captured network traffic.
+- `screenshots/` → Screenshots showing packet capture, filters, and protocol details.
+- `README.md` → Documentation of the task.
+
+## 📷 Screenshots to Capture
+- Wireshark capture screen while traffic is being generated
+- Protocol filters applied (HTTP, DNS, TCP)
+- Summary of packets identified
+
+## ✅ Conclusion
+Packet capture successfully identified network traffic and protocols. Understanding packet types and filters helps analyze network behavior and potential security issues.
